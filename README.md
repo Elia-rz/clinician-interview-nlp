@@ -128,8 +128,4 @@ python -m pip freeze > outputs/environment.txt
 
 ## Credits and reuse
 
-Original course project: Elia Rezaeian and Ehsan Ghorbani, Stevens Institute of Technology, CS 584. This distribution packages and refactors the supplied project code. No license is selected on behalf of the authors; agree on a license and confirm permission for all materials before granting reuse rights.
-
-Official method references: [scikit-learn LDA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.LatentDirichletAllocation.html), [KeyBERT](https://maartengr.github.io/KeyBERT/), [Gensim coherence](https://radimrehurek.com/gensim/models/coherencemodel.html).
-
-See [GitHub upload instructions](docs/GITHUB_UPLOAD.md) to publish the folder.
+Original course project: Elia Rezaeian and Ehsan Ghorbani, Stevens Institute of Technology, CS 584. 
