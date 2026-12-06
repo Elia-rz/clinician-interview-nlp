@@ -1,5 +1,5 @@
 # NLP-Assisted Analysis of Clinician Interviews
-HERE IS THE CHANGE
+
 Explore interview responses about trust, explainability, and clinical AI using **Latent Dirichlet Allocation (LDA)** and **KeyBERT keyword extraction with semantic K-means clustering**.
 
 This repository adapts a **CS 584 Natural Language Processing final project** by **Elia Rezaeian and Ehsan Ghorbani**. The original work analyzed interviews with 11 clinicians who interacted with an AI-based clinical decision support system for breast cancer diagnosis. The public example here is entirely synthetic.
