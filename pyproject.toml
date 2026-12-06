@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinician-interview-nlp"
+version = "0.1.0"
+description = "Exploratory LDA topic modeling and KeyBERT keyword clustering for clinician interviews"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Elia Rezaeian"}, {name = "Ehsan Ghorbani"}]
+dependencies = ["numpy>=1.26,<3", "pandas>=2.2,<3", "scikit-learn>=1.5,<2", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+research = ["gensim>=4.4,<5", "nltk>=3.9,<4", "spacy>=3.8,<4"]
+semantic = ["keybert>=0.8,<1", "sentence-transformers>=3,<6", "contractions>=0.1.73,<1", "wordcloud>=1.9,<2"]
+notebooks = ["jupyterlab>=4,<5", "nbclient>=0.10,<1"]
+
+[project.scripts]
+clinician-nlp = "clinician_nlp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["clinician_nlp*"]

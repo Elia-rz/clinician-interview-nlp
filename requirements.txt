@@ -1,0 +1,2 @@
+# Core demo. Install optional methods with: pip install -e ".[research,semantic,notebooks]"
+-e .

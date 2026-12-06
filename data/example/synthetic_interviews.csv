@@ -1,0 +1,19 @@
+Question_ID,Response_Text
+Q2,I would test the tool with a separate validation dataset before adding it to our workflow.
+Q2,A validation dashboard could show how accuracy changes across different image types.
+Q2,The tool should fit our existing workflow and reduce repeated data entry.
+Q2,Workflow integration matters because opening several screens interrupts the review.
+Q2,Clear training examples would help staff understand when a tool might fail.
+Q2,Training should include difficult examples rather than only successful predictions.
+Q5,A probability display should explain uncertainty and show why the prediction might change.
+Q5,Uncertainty matters when the image is unclear and the probability is close to the decision threshold.
+Q5,A highlighted region could help me inspect which image features influenced the recommendation.
+Q5,I would compare the highlighted image region with the original image features.
+Q5,A concise explanation and an option for more detail would support my review.
+Q5,The explanation should use clear language and link the recommendation to visible evidence.
+Q9,When there is disagreement I would review the image again and check the evidence.
+Q9,Disagreement should trigger another evidence review rather than automatic acceptance.
+Q9,The clinician should retain responsibility for the final decision and document the reasoning.
+Q9,Responsibility and accountability need to be clear before a recommendation reaches a patient.
+Q9,I would ask for a second opinion if the recommendation conflicts with other information.
+Q9,A second opinion can help resolve a conflict between the recommendation and the clinical history.
